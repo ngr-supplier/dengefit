@@ -1,0 +1,6 @@
+{
+  "name": "Denge — Kalori ve Beslenme Takibi",
+  "description": "Günlük kalori, makro, mikro besin ve hedef takibi için çevrimdışı destekli modern beslenme günlüğü.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
